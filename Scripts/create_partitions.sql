@@ -2,7 +2,7 @@
 -- TABLE PARTITIONING SCRIPT
 -- SQL Performance Enhancement with Range Partitioning
 -- ============================================================
--- Author: Amrit Raj
+-- Author: Bhavesh Kumar
 -- Purpose: Implement range partitioning by transaction year
 --          to improve query performance on large datasets
 -- ============================================================

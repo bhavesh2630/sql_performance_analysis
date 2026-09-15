@@ -2,7 +2,7 @@
 -- INDEX CREATION SCRIPT
 -- SQL Performance Enhancement with Indexing Strategy
 -- ============================================================
--- Author: Amrit Raj
+-- Author: Bhavesh Kumar
 -- Purpose: Create indexes to optimize query performance
 --          on the transactions table
 -- ============================================================

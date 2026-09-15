@@ -2,7 +2,7 @@
 -- PERFORMANCE BENCHMARKING QUERIES
 -- SQL Performance Enhancement: Query Testing Suite
 -- ============================================================
--- Author: [Your Name]
+-- Author: bhavesh kumar
 -- Date: January 2026
 -- Purpose: Test queries to benchmark performance improvements
 --          from indexing and partitioning strategies

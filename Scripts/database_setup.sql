@@ -1,7 +1,7 @@
 -- ============================================================
 -- DATABASE SETUP FOR SQL PERFORMANCE ENHANCEMENT PROJECT
 -- ============================================================
--- Author: Amrit Raj
+-- Author: Bhavesh kumar
 -- Purpose: Create database and import transaction data for
 --          performance benchmarking of indexing & partitioning
 -- ============================================================
